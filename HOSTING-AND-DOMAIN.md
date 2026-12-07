@@ -10,12 +10,18 @@ Most builders have a Publish button and give you a free address. Use that first.
 ## Move to free hosting (Cloudflare Pages)
 1. Get your site files from the builder (download, or send to GitHub).
 2. Sign up free at Cloudflare and open **Workers & Pages**.
-3. Use **Direct Upload**: drag and drop a zip or a folder of ready site files. You get an address like `<project>.pages.dev` ([docs](https://developers.cloudflare.com/pages/get-started/direct-upload/)).
-4. Open the address and click through every page.
+3. Pick one way to publish:
+   - **Connect GitHub (better if you will keep changing the site).** Every push makes a preview on its own. This is how Impact Connect itself is published. You do not need to upload by hand each time.
+   - **Direct Upload (simplest to start).** Drag and drop a zip or a folder of ready site files. You get an address like `<project>.pages.dev` ([docs](https://developers.cloudflare.com/pages/get-started/direct-upload/)). Impact Connect started this way, then moved to GitHub because repeated manual uploads were slow and easy to get wrong.
+4. Open the preview address and click through every page. Only then make it live.
 
 Things to know:
 - Cloudflare now points *new* static sites to "Workers Static Assets". Pages still works and is in their docs today ([docs](https://developers.cloudflare.com/pages/get-started/direct-upload/)). Check which one the page shows when you sign up.
 - If you choose Direct Upload, you cannot switch to automatic Git updates later. You would make a new project.
+- Preview links are public by default. Anyone with the link can open them. You can lock them with Cloudflare Access ([docs](https://developers.cloudflare.com/pages/configuration/preview-deployments/)). Do not put private data in a preview.
+- If a bad version goes live, use **Rollback** in Deployments to return to an earlier production version ([docs](https://developers.cloudflare.com/pages/configuration/rollbacks/)). Old deployments are deleted after 30 days, except the 100 most recent and the current one.
+- Before each deploy, compare the page count with the last one. A deploy that carries fewer files than before can silently drop pages.
+- Phones and browsers keep old copies for a while. After a fix, test on a phone you have not used for that site.
 - The free plan allows 20,000 files per site, each up to 25 MiB ([limits](https://developers.cloudflare.com/pages/platform/limits/)).
 
 ## Alternative: GitHub Pages

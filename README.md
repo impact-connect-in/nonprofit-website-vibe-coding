@@ -53,7 +53,7 @@ Do not delete or switch off your old site until the end. Work on a preview.
 3. **List what you keep.** Write down: your domain, your texts, your pictures, your menu, and the **address of every page** (like `/about`). You will need the list for step 6.
 4. **Rebuild with AI.** Use Path A, steps 1 to 4. Paste your own texts into the prompt and ask the AI to use them word for word. Keep the same page names where you can.
 5. **Compare old and new.** Open both sites side by side. Check every page, every picture, every link, the donate and contact forms. Tick each page off in a list.
-6. **Redirect old links.** If an old page address changes, add a redirect from the old address to the new one. Google says permanent redirects (301) keep your ranking credit ([Google guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)). On Cloudflare Pages you put them in a plain file called `_redirects` ([how](https://developers.cloudflare.com/pages/configuration/redirects/)). Ask your AI: "Make a _redirects file from this list of old and new addresses."
+6. **Redirect old links.** If an old page address changes, add a redirect from the old address to the new one. On Cloudflare Pages, put a file named `_redirects` at the root of your site, one line per old address, like `/old-page/ /new-page/ 301` ([docs](https://developers.cloudflare.com/pages/configuration/redirects/)). This is how Impact Connect moved a site off WordPress. Google says permanent redirects (301) keep your ranking credit ([Google guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)). On Cloudflare Pages you put them in a plain file called `_redirects` ([how](https://developers.cloudflare.com/pages/configuration/redirects/)). Ask your AI: "Make a _redirects file from this list of old and new addresses."
 7. **Go live, but keep the old site.** Point your domain to the new site only after step 5 is fully ticked. Keep the old site running until you have checked the new one for a few days.
 8. **Know your way back.** If something breaks, point your domain back to the old site. This only works if you did not delete it. Then run our checklist ([CHECKLIST.md](CHECKLIST.md)) on the new site.
 
@@ -148,6 +148,7 @@ Pick what you need. Each page has picture cards, plain English and honest limits
 | [MONTHLY-CARE.md](MONTHLY-CARE.md) | A 15-minute monthly care routine |
 | [FIRST-PROMPTS.md](FIRST-PROMPTS.md) | First prompts for a school, health camp, donation drive or volunteer drive |
 | [EXAMPLE-WALKTHROUGH.md](EXAMPLE-WALKTHROUGH.md) | A made-up sample, start to finish |
+| [LESSONS.md](LESSONS.md) | What went wrong for us, and what we do now |
 | [CHECKLIST-PRINT.md](CHECKLIST-PRINT.md) | Print-friendly checklist (Print, Save as PDF) |
 | [README.hi.md](README.hi.md) | हिंदी: यहाँ से शुरू करें और तीन रास्ते |
 

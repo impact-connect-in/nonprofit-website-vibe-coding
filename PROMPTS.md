@@ -29,3 +29,14 @@ Measure page size, image sizes, cache headers and compression on my home page an
 ## Prompt: testing and release
 Write a short smoke test that opens my home page, a form page and the sign-in page and checks that each loads and shows its main heading. Then list the steps to release a change safely: preview, check, go live, and how to roll back. Do not submit real forms in tests.
 
+## Prompt: email
+Check my domain's email records. Show me the SPF, DKIM and DMARC records you find. Tell me if there is more than one SPF record, if SPF uses more than 10 lookups, and what my DMARC policy is. Give me the exact DNS lines to fix each problem. Answer PASS or FAIL for each of SPF, DKIM and DMARC.
+
+## Prompt: AI helpers
+List every AI tool or agent that can change my website, and what access each one has (read, write, publish, send, pay). Mark any that have more access than they need. Check that none can send, delete or pay without a person approving. Answer PASS or FAIL for each tool and say how to reduce its access.
+
+## Prompt: incident plan
+Write a one-page incident plan for my NGO website in plain words. Include: who decides, who fixes, who tells donors and the public, a list of key accounts and owners (no passwords), how to switch to a notice page, and a short after-incident review form. Keep it under one page.
+
+## Prompt: backups
+List what is backed up on my site (database, files, settings), where each copy is stored, and when it last ran. Check the 3-2-1 rule. Then show me the steps to restore the latest backup to a test copy without touching the live site. Answer PASS or FAIL for each item.

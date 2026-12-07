@@ -4,6 +4,7 @@
 
 **Build your NGO website with AI help, and know it is safe.**
 A free, plain-English guide for people who are not programmers. Made by [Impact Connect](https://impact-connect.in), an Indian nonprofit platform. Licence: GPL v3.
+🇮🇳 **हिंदी में शुरू करें:** [README.hi.md](README.hi.md)
 
 ## Start here: which path are you on?
 <img src="images/start-here.svg" alt="Three paths: A no website, B WordPress or Wix, C already an AI-made site" width="100%">
@@ -35,7 +36,7 @@ Not sure? If you can open your site in a browser and a person (not an AI) built 
    > Build a simple website for [NGO name], an Indian nonprofit that [one line about your work]. Pages: Home, About us, Our work, Donate, Contact. Use clear, simple English and large readable text. It must work well on a phone. Put a contact form with a spam check. Do not add any password, key or secret inside the page code. Show me a preview.
 3. **Preview.** Click every page and button, on your phone and your laptop. Write down what looks wrong.
 4. **Improve by chatting.** Ask for one change at a time ("make the Donate button bigger"). Free builders stop when your daily credits end. Come back tomorrow or plan fewer changes.
-5. **Publish on a free address.** Simplest: use the publish button inside the builder. Or download your project and host it free on [Cloudflare Pages](https://pages.cloudflare.com), which gives you an address like `yourngo.pages.dev`. Check that your builder lets you download or send your project out. If it does not, you cannot move later.
+5. **Publish on a free address.** Simplest: use the publish button inside the builder. Or download your project and host it free on [Cloudflare Pages](https://pages.cloudflare.com), which gives you an address like `yourngo.pages.dev`. Check that your builder lets you download or send your project out. If it does not, you cannot move later. Cloudflare now points new static sites to a newer product (Workers Static Assets). Pages still works. Step-by-step help and the details are in [HOSTING-AND-DOMAIN.md](HOSTING-AND-DOMAIN.md).
 6. **Domain (optional).** A free address works, but looks less trusted. Your own domain is **not free**: you pay a registrar a yearly fee. This guide cannot make that free. If you already own a domain, you keep it and point it to the new site.
 7. **Run our checklist.** Open [CHECKLIST.md](CHECKLIST.md). Paste the prompts from [PROMPTS.md](PROMPTS.md) into your builder one by one. Fix each FAIL (see Path C steps 3 to 5).
 8. **Back up.** Download the project and save it in two places. A builder can change or close its free plan.
@@ -131,6 +132,24 @@ For a small NGO with a simple site, it is often a good first step. For a complex
 **A real example from our own work.** A deploy once replaced the live site with an older set of files. Some pages that existed before simply vanished. Nothing warned us. We found it by checking the pages after the change, and fixed it by uploading the full, current file set. The lesson: keep a backup, and check every page after every release.
 
 <img src="images/checklist-14.svg" alt="The 14-point checklist: security headers, forms and login, public files, privacy and DPDP, database, SEO and AI search, accessibility, speed, testing, release, email, AI helpers, incident plan, backups" width="100%">
+
+## More guides
+Pick what you need. Each page has picture cards, plain English and honest limits. Facts were checked on 7 Dec 2026.
+
+| Guide | What you get |
+|---|---|
+| [BUILDERS.md](BUILDERS.md) | Pick a free AI builder: limits, export, branding |
+| [COSTS.md](COSTS.md) | What is free and what costs money |
+| [HOSTING-AND-DOMAIN.md](HOSTING-AND-DOMAIN.md) | Free hosting and your own domain, click by click |
+| [DONATIONS.md](DONATIONS.md) | Donations and payments, safely |
+| [PRIVACY-DPDP.md](PRIVACY-DPDP.md) | Privacy and the DPDP law in plain words |
+| [EMAIL-SETUP.md](EMAIL-SETUP.md) | Email that does not land in spam (SPF, DKIM, DMARC) |
+| [GLOSSARY.md](GLOSSARY.md) | Words you will meet, explained |
+| [MONTHLY-CARE.md](MONTHLY-CARE.md) | A 15-minute monthly care routine |
+| [FIRST-PROMPTS.md](FIRST-PROMPTS.md) | First prompts for a school, health camp, donation drive or volunteer drive |
+| [EXAMPLE-WALKTHROUGH.md](EXAMPLE-WALKTHROUGH.md) | A made-up sample, start to finish |
+| [CHECKLIST-PRINT.md](CHECKLIST-PRINT.md) | Print-friendly checklist (Print, Save as PDF) |
+| [README.hi.md](README.hi.md) | हिंदी: यहाँ से शुरू करें और तीन रास्ते |
 
 ## What good looks like
 A site that passes the security-header check shows lines like these:

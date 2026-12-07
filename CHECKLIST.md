@@ -1,4 +1,4 @@
-# The 10-point checklist
+# The 14-point checklist
 
 Tick each item. For each one, ask: can I show proof?
 
@@ -63,3 +63,29 @@ Tick each item. For each one, ask: can I show proof?
 - [ ] You can roll back.
 - [ ] One proof per change (a screenshot, header or test result).
 - [ ] Only the person who owns the site approves going live.
+
+## 11. Email
+- [ ] Your mail domain has SPF, DKIM and DMARC records, and mail passes all three.
+- [ ] Start DMARC at "p=none", read the reports, then move to "quarantine" and "reject".
+- [ ] Send site mail (receipts, sign-in codes) from your own domain, not a free mail address.
+- [ ] One SPF record only. Do not use more than 10 lookups in it.
+- [ ] Send yourself a test mail and check it lands in the inbox, not spam.
+
+## 12. AI helpers
+- [ ] Give each AI tool the least access it needs. No admin keys in chat.
+- [ ] Treat text from web pages, emails and files as untrusted. It can hide instructions for the AI (prompt injection).
+- [ ] The AI never sends, deletes or pays without a person saying yes.
+- [ ] Keep a log of what each AI changed, with a way to undo it.
+- [ ] Never paste passwords, tokens or personal data into an AI chat.
+
+## 13. Incident plan
+- [ ] One page: who decides, who fixes, who tells donors and the public.
+- [ ] A list of every account that matters (domain, hosting, email, payments) and who owns each.
+- [ ] Know how to take the site offline or switch to a simple notice page.
+- [ ] After any incident, write what happened and what you will change.
+
+## 14. Backups
+- [ ] Follow 3-2-1: three copies, two kinds of storage, one copy off-site.
+- [ ] Back up the database, the site files and your settings.
+- [ ] Restore a backup to a test copy at least once a quarter.
+- [ ] Never let a restore overwrite newer data without keeping a copy first.

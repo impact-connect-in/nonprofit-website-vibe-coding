@@ -2,15 +2,47 @@
 
 This guide is written in our own words. Ideas and checkpoints were learned from the sources below. We thank their authors.
 
-## Sources under permissive licences
-- finehq/vibe-coding-checklist, MIT License. https://github.com/finehq/vibe-coding-checklist
-- jalaalrd/full-stack-audit, MIT License. https://github.com/jalaalrd/full-stack-audit
-- qualityclouds/vibe-coding-security-prompts, MIT License, Quality Clouds. https://github.com/qualityclouds/vibe-coding-security-prompts
-- sahilsinghi/dpdp-compliance-tool, MIT License, Sahil Singhi. https://github.com/sahilsinghi/dpdp-compliance-tool
-- thedaviddias/Front-End-Checklist, MIT License. https://github.com/thedaviddias/Front-End-Checklist
-- alisaeedkw/awesome-vibe-coding-security, CC0 1.0 (public domain). https://github.com/alisaeedkw/awesome-vibe-coding-security
+## Sources under the MIT licence (notices kept as MIT requires)
 
-MIT notice: the MIT licence permits use, copying and modification of the software and documentation, provided the original copyright and permission notice are kept. Each project's own LICENSE file holds its full notice and copyright line; see the links above.
+- finehq/vibe-coding-checklist. https://github.com/finehq/vibe-coding-checklist
+  Copyright (c) 2025 Fine
+- qualityclouds/vibe-coding-security-prompts. https://github.com/qualityclouds/vibe-coding-security-prompts
+  Copyright (c) 2026 Quality Clouds
+- sahilsinghi/dpdp-compliance-tool. https://github.com/sahilsinghi/dpdp-compliance-tool
+  Copyright (c) 2025 Sahil Singhi
+- thedaviddias/Front-End-Checklist. https://github.com/thedaviddias/Front-End-Checklist
+  Copyright (c) 2017-2026 David Dias
+- jalaalrd/full-stack-audit. https://github.com/jalaalrd/full-stack-audit
+  The README says "MIT". The repository has no separate licence file or copyright line, so none can be reproduced here. Credited by name.
+
+The MIT licence text for the four projects with a notice above (identical wording, only the copyright line differs):
+
+```
+MIT License
+
+Copyright (c) <year> <copyright holder, as listed above>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Public domain
+- alisaeedkw/awesome-vibe-coding-security, CC0 1.0 Universal. https://github.com/alisaeedkw/awesome-vibe-coding-security
 
 ## Ideas learned, nothing copied
 - OWASP Cheat Sheet Series, CC BY-SA 4.0. https://github.com/OWASP/CheatSheetSeries

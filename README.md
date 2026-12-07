@@ -13,8 +13,8 @@ You tell an AI tool what you want, and it writes the website. It is fast. But th
 - 🙋 Volunteers and interns who look after the website
 - 🏫 Small teams with no developer
 
-## The 10-point checklist at a glance
-<img src="images/checklist-10.svg" alt="The 10-point checklist: security headers, forms and login, public files, privacy and DPDP, database, SEO and AI search, accessibility, speed, testing, release" width="100%">
+## The 14-point checklist at a glance
+<img src="images/checklist-14.svg" alt="The 14-point checklist: security headers, forms and login, public files, privacy and DPDP, database, SEO and AI search, accessibility, speed, testing, release, email, AI helpers, incident plan, backups" width="100%">
 
 Full list with tick boxes: [CHECKLIST.md](CHECKLIST.md)
 
@@ -34,8 +34,8 @@ A site that passes the security-header check shows lines like these:
 ## What is inside
 | File | What you get |
 |---|---|
-| [CHECKLIST.md](CHECKLIST.md) | The 10-point checklist with tick boxes |
-| [PROMPTS.md](PROMPTS.md) | 9 copy-paste prompts, each ends in PASS or FAIL |
+| [CHECKLIST.md](CHECKLIST.md) | The 14-point checklist with tick boxes |
+| [PROMPTS.md](PROMPTS.md) | 13 copy-paste prompts, each ends in PASS or FAIL |
 | [NGO-NOTES.md](NGO-NOTES.md) | Donation trust, tax-exemption display, DPDP, India-only content |
 | [FREE-TOOLS.md](FREE-TOOLS.md) | Free tools only, no paid tools needed |
 | [CREDITS.md](CREDITS.md) | Sources and licence notices |

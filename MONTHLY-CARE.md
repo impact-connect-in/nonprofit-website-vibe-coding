@@ -2,14 +2,15 @@
 
 <img src="images/monthly-care.svg" alt="Six steps in a 15 minute monthly website care routine" width="100%">
 
-A site is not "done" once it is live. Most breakages come from things nobody checked for months. Set a monthly reminder and do these six things. Times are a guide, not a promise.
+A site is not "done" once it is live. Most breakages come from things nobody checked for months. Set a monthly reminder and do these seven things. Times are a guide, not a promise.
 
 1. **Open every page** on your phone and laptop. Note anything odd.
 2. **Send a test through each form.** Check the message arrives, also in spam.
 3. **Check dates.** Domain renewal, plan end dates, and any logins that expire. Put each date in a calendar.
 4. **Take a fresh backup.** Download your project. Keep it in two places.
 5. **Re-run two or three checks** from [PROMPTS.md](PROMPTS.md), such as security headers and public files. Fix every FAIL.
-6. **Write one line** in a log: date, what you changed, who did it.
+6. **Check free-plan limits.** If your site uses a free database or free tool, open its usage page. Daily caps can stop your site until they reset. Impact Connect hit such caps more than once.
+7. **Write one line** in a log: date, what you changed, who did it.
 
 ## Once a year
 - Re-read [CHECKLIST.md](CHECKLIST.md) and run every point.

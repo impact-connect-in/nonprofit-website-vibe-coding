@@ -12,10 +12,14 @@ This guide is written in our own words. Ideas and checkpoints were learned from 
   Copyright (c) 2025 Sahil Singhi
 - thedaviddias/Front-End-Checklist. https://github.com/thedaviddias/Front-End-Checklist
   Copyright (c) 2017-2026 David Dias
+- WebSmartTools/email-deliverability (the free skill only; we did not use its paid pack). https://github.com/WebSmartTools/email-deliverability
+  Copyright (c) 2026 WebSmart Studios
+- OWASP/SecureAI-Guide. https://github.com/OWASP/SecureAI-Guide
+  Copyright (c) 2026 OWASP
 - jalaalrd/full-stack-audit. https://github.com/jalaalrd/full-stack-audit
   The README says "MIT". The repository has no separate licence file or copyright line, so none can be reproduced here. Credited by name.
 
-The MIT licence text for the four projects with a notice above (identical wording, only the copyright line differs):
+The MIT licence text for the projects with a notice above (identical wording, only the copyright line differs):
 
 ```
 MIT License
@@ -47,6 +51,9 @@ SOFTWARE.
 ## Ideas learned, nothing copied
 - OWASP Cheat Sheet Series, CC BY-SA 4.0. https://github.com/OWASP/CheatSheetSeries
 - W3C WCAG Quick Reference. https://www.w3.org/WAI/WCAG21/quickref/
+- OWASP Cheat Sheet "LLM Prompt Injection Prevention" and the OWASP Top 10 for LLM applications, ideas for the AI helpers section, our own words.
+- capetron incident-response and backup guides (CC BY-SA 4.0) and nigel-roberts/small-org-incident-response-plan, ideas for the incident and backup sections, our own words.
+- razorpay/markdown-docs (webhook and security notes), read for ideas only.
 - Other guides we read for ideas only, with licences we could not confirm or that do not fit: hacrex/the-vibe-coding-handbook, WebDevPeterGriffin/The-VibeCode-Bible, epifive/website-privacy-kit, thegreatsao/seo-checklist.
 
 ## This repository

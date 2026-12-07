@@ -55,6 +55,7 @@ SOFTWARE.
 - capetron incident-response and backup guides (CC BY-SA 4.0) and nigel-roberts/small-org-incident-response-plan, ideas for the incident and backup sections, our own words.
 - razorpay/markdown-docs (webhook and security notes), read for ideas only.
 - Other guides we read for ideas only, with licences we could not confirm or that do not fit: hacrex/the-vibe-coding-handbook, WebDevPeterGriffin/The-VibeCode-Bible, epifive/website-privacy-kit, thegreatsao/seo-checklist.
+- Vibe coding guides read for ideas, written again in our own words: Replit "Vibe coding 101" (https://docs.replit.com/learn/foundations/vibe-coding-101), Zapier "How to vibe code" (https://zapier.com/blog/how-to-vibe-code/), Hostinger "10 vibe coding best practices" (https://www.hostinger.com/tutorials/vibe-coding-best-practices/), and the Canadian Centre for Cyber Security "Managing security risks in vibe coding, ITSM.60.043" (https://www.cyber.gc.ca/en/guidance/managing-security-risks-vibe-coding-itsm60043). No text copied.
 
 ## This repository
 Copyright (C) Impact Connect. Released under the GNU General Public License v3.0, see LICENSE.

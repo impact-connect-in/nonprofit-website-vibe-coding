@@ -18,10 +18,12 @@ Gmail asks every sender to set up SPF or DKIM. Bulk senders need SPF, DKIM and D
 5. **Send a test to a Gmail address.** See if it lands in the inbox or in spam. Repeat monthly.
 
 ## Free email for NGOs
+- **Cloudflare Email Routing (receive only):** make addresses like `contact@yourdomain` and forward them to a Gmail you already use. Free. Your domain's DNS must be on Cloudflare ([docs](https://developers.cloudflare.com/email-service/get-started/route-emails/), [product page](https://www.cloudflare.com/products/email-routing/)). Impact Connect uses this. It does not give you a mailbox, and sending needs a separate service.
 - **Zoho Mail free plan:** up to 5 users on one custom domain, 5 GB each, in the US, EU and India data centres, with no IMAP/POP ([Zoho](https://www.zoho.com/mail/compare/overview.html)).
 - **Google Workspace for Nonprofits:** free if you qualify. You must be a registered charity and be verified by Goodstack ([Google](https://www.google.com/nonprofits/about/eligibility/), India eligibility on [this page](https://support.google.com/nonprofits/answer/3215869?co=GENIE.CountryCode%3DIN&hl=en)).
 
 ## Honest limits
+- If your mailboxes come with a hosting plan, they can disappear when the plan ends. Export or forward the old mail before the end date, and check the copy opens.
 - Free email plans have limits. Read them first.
 - A custom-domain email needs your own domain, which is not free (see [COSTS.md](COSTS.md)).
 - SPF, DKIM and DMARC reduce spam problems. They cannot promise inbox delivery.
